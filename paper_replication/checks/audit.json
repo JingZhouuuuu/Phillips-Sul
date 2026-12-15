@@ -1,0 +1,11 @@
+{
+  "input_sha": "b7f891e7954ae0505411f9571d1ead8f3dc89f9da117bf2764610186ce725c3e",
+  "n_panels": 38,
+  "n_specs": 859,
+  "classification_keys": 892,
+  "max_t_error": 1.7763568394002505e-13,
+  "base_imputations": 119,
+  "backtest_cases": 96,
+  "archived_stata_match": true,
+  "native_stata_current": false
+}
